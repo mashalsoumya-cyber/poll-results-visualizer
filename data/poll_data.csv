@@ -1,0 +1,21 @@
+Respondent_ID,Date,Region,Age_Group,Gender,Question,Selected_Option,Satisfaction,Feedback
+1,2026-04-01,North,18-24,Female,Favorite Tool,Python,5,Very useful and easy
+2,2026-04-01,South,25-34,Male,Favorite Tool,Excel,4,Helpful for reports
+3,2026-04-01,East,18-24,Female,Favorite Tool,Python,5,Loved the charts
+4,2026-04-02,West,35-44,Male,Favorite Tool,Power BI,4,Great dashboard feel
+5,2026-04-02,North,25-34,Female,Favorite Tool,Tableau,3,Good but needs practice
+6,2026-04-02,South,18-24,Male,Favorite Tool,Python,5,Best for analysis
+7,2026-04-03,East,25-34,Female,Favorite Tool,Excel,4,Simple and fast
+8,2026-04-03,West,18-24,Female,Favorite Tool,Python,5,Very intuitive
+9,2026-04-03,North,35-44,Male,Favorite Tool,Power BI,4,Professional visuals
+10,2026-04-04,South,25-34,Female,Favorite Tool,Python,5,My top choice
+11,2026-04-04,East,18-24,Male,Favorite Tool,Excel,3,Okay for basics
+12,2026-04-04,West,25-34,Female,Favorite Tool,Python,5,Amazing for students
+13,2026-04-05,North,18-24,Male,Favorite Tool,Tableau,4,Interactive feel
+14,2026-04-05,South,35-44,Female,Favorite Tool,Power BI,5,Useful for business
+15,2026-04-05,East,25-34,Male,Favorite Tool,Python,4,Good and flexible
+16,2026-04-06,West,18-24,Female,Favorite Tool,Excel,3,Easy to start
+17,2026-04-06,North,25-34,Male,Favorite Tool,Python,5,Best overall
+18,2026-04-06,South,18-24,Female,Favorite Tool,Power BI,4,Good dashboards
+19,2026-04-07,East,35-44,Female,Favorite Tool,Tableau,4,Nice visual stories
+20,2026-04-07,West,25-34,Male,Favorite Tool,Python,5,Highly recommended
